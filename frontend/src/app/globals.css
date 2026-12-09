@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  /* Playground Monochrome Light & Grey Color Theme */
+  --pg-canvas: #f4f4f5;
+  --pg-surface: #ffffff;
+  --pg-surface-muted: #fafafa;
+  --pg-surface-subtle: #f4f4f5;
+  --pg-surface-hover: #e4e4e7;
+
+  --pg-border: #e4e4e7;
+  --pg-border-strong: #d4d4d8;
+  --pg-border-focus: #52525b;
+
+  --pg-text: #18181b;
+  --pg-text-secondary: #3f3f46;
+  --pg-text-muted: #52525b;
+  --pg-text-subtle: #71717a;
+  --pg-text-placeholder: #a1a1aa;
+
+  --pg-accent: #18181b;
+  --pg-accent-hover: #27272a;
+  --pg-accent-fg: #fafafa;
+
+  --pg-code-bg: #18181b;
+  --pg-code-fg: #f4f4f5;
+}
+
+@theme inline {
+  --color-background: var(--pg-canvas);
+  --color-foreground: var(--pg-text);
+  --color-canvas: var(--pg-canvas);
+  --color-surface: var(--pg-surface);
+  --color-surface-muted: var(--pg-surface-muted);
+  --color-surface-subtle: var(--pg-surface-subtle);
+  --color-surface-hover: var(--pg-surface-hover);
+  --color-border: var(--pg-border);
+  --color-border-strong: var(--pg-border-strong);
+  --color-border-focus: var(--pg-border-focus);
+  --color-ink: var(--pg-text);
+  --color-ink-secondary: var(--pg-text-secondary);
+  --color-muted: var(--pg-text-muted);
+  --color-subtle: var(--pg-text-subtle);
+  --color-placeholder: var(--pg-text-placeholder);
+  --color-accent: var(--pg-accent);
+  --color-accent-hover: var(--pg-accent-hover);
+  --color-accent-fg: var(--pg-accent-fg);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--pg-canvas);
+  color: var(--pg-text);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+.markdown-body p + p,
+.markdown-body ul + p,
+.markdown-body ol + p,
+.markdown-body pre + p {
+  margin-top: 0.65rem;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin-top: 0.45rem;
+  margin-bottom: 0.45rem;
+  padding-left: 1.25rem;
+}
+
+.markdown-body ul {
+  list-style-type: disc;
+}
+
+.markdown-body ol {
+  list-style-type: decimal;
+}
+
+.markdown-body code {
+  border-radius: 0.25rem;
+  background-color: var(--pg-surface-subtle);
+  color: var(--pg-text);
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85em;
+}
+
+.markdown-body pre {
+  margin-top: 0.5rem;
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background-color: var(--pg-code-bg);
+  padding: 0.75rem;
+  color: var(--pg-code-fg);
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.markdown-body table {
+  margin-top: 0.5rem;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85em;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid var(--pg-border-strong);
+  padding: 0.35rem 0.5rem;
+  text-align: left;
+}
+
+.markdown-body th {
+  background-color: var(--pg-surface-subtle);
+  font-weight: 600;
+}
